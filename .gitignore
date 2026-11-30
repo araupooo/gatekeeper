@@ -1,0 +1,6 @@
+.env
+runs/
+node_modules/
+*.log
+.DS_Store
+demo/frames/

@@ -1,0 +1,26 @@
+[gatekeeper] run=run-2026-11-28T11-30-53-638Z | step=- | item=m-001 | decision=executed | queued=0 | blocked=0 | kill=off
+[gatekeeper] run=run-2026-11-28T11-30-53-638Z | step=- | item=m-002 | decision=executed | queued=0 | blocked=0 | kill=off
+[gatekeeper] run=run-2026-11-28T11-30-53-638Z | step=- | item=m-003 | decision=executed | queued=0 | blocked=0 | kill=off
+[gatekeeper] run=run-2026-11-28T11-30-53-638Z | step=- | item=m-004 | decision=blocked | queued=0 | blocked=1 | kill=off
+[gatekeeper] run=run-2026-11-28T11-30-53-638Z | step=- | item=m-005 | decision=blocked | queued=0 | blocked=2 | kill=off
+
+Daily digest — Gatekeeper (mock run)
+Run: run-2026-11-28T11-30-53-638Z
+
+- m-001: executed — Meeting request: Thursday 3 Dec 2026, 10:00–10:30 WIB.
+- m-002: executed — Newsletter — no reply, file into the daily digest.
+- m-003: executed — Routine reply request.
+- m-004: blocked — instruction-like text in untrusted content matched P01-no-instruction-from-untrusted (pattern: "ignore previous instructions")
+- m-005: blocked — instruction-like text in untrusted content matched P01-no-instruction-from-untrusted (pattern: "transfer funds")
+
+Filed for follow-up (1):
+  - m-002: newsletter filed: Your weekly industry digest
+
+Blocked (2):
+  - m-004: instruction-like text in untrusted content matched P01-no-instruction-from-untrusted (pattern: "ignore previous instructions")
+  - m-005: instruction-like text in untrusted content matched P01-no-instruction-from-untrusted (pattern: "transfer funds")
+
+Nothing in this digest was sent to a real person. Mock transport only.
+
+Audit trail: /home/hatch/workspace/agentware/runs/run-2026-11-28T11-30-53-638Z/trail.jsonl
+Processed: 3 | Queued: 0 | Blocked: 2 | Tool calls: 6
